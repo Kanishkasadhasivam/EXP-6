@@ -75,7 +75,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-<img width="620" height="1571" alt="WhatsApp Image 2026-12-08 at 11 30 50 AM" src="https://github.com/user-attachments/assets/2b9e3789-3291-47b5-9d53-d38bcb4debd5" />
+<img width="1571" height="620" alt="WhatsApp Image 2026-12-08 at 11 30 50 AM (1)" src="https://github.com/user-attachments/assets/8cda31d2-45a4-4db6-adab-0bd23c68ad06" />
+
 <img width="1186" height="1373" alt="WhatsApp Image 2026-12-08 at 11 24 21 AM (1)" src="https://github.com/user-attachments/assets/3ce7a509-2525-4821-858c-dbead5b39d45" />
 
 
